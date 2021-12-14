@@ -7,4 +7,4 @@ This project is a school project and (for now) only accessable in german.
 * DatabaseControl.php
 * [UserAdministration.php](https://github.com/real-Shurakra/LehrerbewertungsWebseite/wiki/UserAdministration.php)
 * [SchooldataAdministration.php](https://github.com/real-Shurakra/LehrerbewertungsWebseite/wiki/SchooldataAdministration.php) (bald verfügbar)
-* QuestionarieAdministration.php (bald verfügbar)
+* QuestionnaireAdministration.php (bald verfügbar)
