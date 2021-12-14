@@ -5,6 +5,6 @@ This project is a school project and (for now) only accessable in german.
 * main.php
 * phpjsinterface.php
 * DatabaseControl.php
-* UserAdministration.php
-* SchooldataAdministration.php (bald verfügbar)
+* [UserAdministration.php](https://github.com/real-Shurakra/LehrerbewertungsWebseite/wiki/UserAdministration.php)
+* [SchooldataAdministration.php](https://github.com/real-Shurakra/LehrerbewertungsWebseite/wiki/SchooldataAdministration.php) (bald verfügbar)
 * QuestionarieAdministration.php (bald verfügbar)
