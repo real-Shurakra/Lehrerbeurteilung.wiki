@@ -1,137 +1,166 @@
 <table>
-  <tr>
-    <th>Implementiert </th>
-    <th>Bezeichnung</th>
-    <th>Adminonly </th>
-    <th>Funktion</th>
-  </tr>
-<tr>
-	<td>✔</td>
-	<td>Fach anlegen</td>
-	<td>✔</td>
-	<td>
-		<details>
-			<summary>addSubject()</summary>
-			<ul>
-				<li>
-					Parameter:
-					<ul>
-						<li>mode = "addSubject"</li>
-						<li>subjectName = <i>Name des neuen Fachs</i></li>
-					</ul>
-				</li>
-				<li>
-					Return:
-					<ul>
-						<li>array('returncode'=>true, 'returnvalue'=>true)<br>Fach angelegt</li>
-						<li>array('returncode'=>true, 'returnvalue'=>false)<br>User ist nicht root</li>
-					</ul>
-				</li>
-				<li>
-					Exception:
-					<ul>
-						<li>array('returncode'=>false, 'returnvalue'=>$error->getMessage())<br>Gibt den Fehler direckt aus</li>
-					</ul>
-				</li>
-			<ul>
-		</details>
-	</td>
-</tr>
-<tr>
-	<td>✔</td>
-	<td>Fach soft-delete umschalten</td>
-	<td>✔</td>
-	<td>
-		<details>
-			<summary>changeSubjectDelete()</summary>
-			<ul>
-				<li>
-					Parameter:
-					<ul>
-						<li>mode = "changeSubjectDelete"</li>
-						<li>subjectName = <i>Name des Fachs</i></li>
-					</ul>
-				</li>
-				<li>
-					Return:
-					<ul>
-						<li>array('returncode'=>true, 'returnvalue'=>true)<br>Fach angelegt</li>
-						<li>array('returncode'=>true, 'returnvalue'=>false)<br>User ist nicht root</li>
-					</ul>
-				</li>
-				<li>
-					Exception:
-					<ul>
-						<li>array('returncode'=>false, 'returnvalue'=>$error->getMessage())<br>Gibt den Fehler direckt aus</li>
-					</ul>
-				</li>
-			<ul>
-		</details>
-	</td>
-</tr>
-<tr>
-	<td>✔</td>
-	<td>Klasse anlegen</td>
-	<td>✔</td>
-	<td>
-		<details>
-			<summary>addClass()</summary>
-			<ul>
-				<li>
-					Parameter:
-					<ul>
-						<li>mode = "addClass"</li>
-						<li>className = <i>Name der Klasse</i></li>
-						<li>studentCount = <i>Schüleranzahl</i></li>
-					</ul>
-				</li>
-				<li>
-					Return:
-					<ul>
-						<li>array('returncode'=>true, 'returnvalue'=>true)<br>Fach angelegt</li>
-						<li>array('returncode'=>true, 'returnvalue'=>false)<br>User ist nicht root</li>
-					</ul>
-				</li>
-				<li>
-					Exception:
-					<ul>
-						<li>array('returncode'=>false, 'returnvalue'=>$error->getMessage())<br>Gibt den Fehler direckt aus</li>
-					</ul>
-				</li>
-			<ul>
-		</details>
-	</td>
-</tr>
-<tr>
-	<td>✔</td>
-	<td>Klasse soft-delete</td>
-	<td>✔</td>
-	<td>
-		<details>
-			<summary>changeClassDelete()</summary>
-			<ul>
-				<li>
-					Parameter:
-					<ul>
-						<li>mode = "changeClassDelete"</li>
-						<li>className = <i>Name der Klasse</i></li>
-					</ul>
-				</li>
-				<li>
-					Return:
-					<ul>
-						<li>array('returncode'=>true, 'returnvalue'=>true)<br>Fach angelegt</li>
-						<li>array('returncode'=>true, 'returnvalue'=>false)<br>User ist nicht root</li>
-					</ul>
-				</li>
-				<li>
-					Exception:
-					<ul>
-						<li>array('returncode'=>false, 'returnvalue'=>$error->getMessage())<br>Gibt den Fehler direckt aus</li>
-					</ul>
-				</li>
-			<ul>
-		</details>
-	</td>
-</tr>
-</table>
+    <tr>
+        <th>Beschreibung</th>
+        <th>Funktion</th>
+    </tr>
+
+    <tr>
+        <td>Ein neues Fach anlegen</td>
+        <td>
+            <details>
+                <summary>addClass()</summary>
+                <ul>
+                    <li>
+                        Parameter:
+                        <ul>
+                            <li>className = <i>Name der neuen Klasse</i></li>
+                            <li>studentCount = <i>Anzahl der Schüler in der Klasse</i></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Return:
+                        <ul>
+                            <li>array('rc'=>true, 'rv'=>integer)
+                                <ul>
+                                    <li>0 - Klasse angelegt</li>
+                                    <li>1 - Klasse bereits vorhanden</li>
+                                    <li>2 - Klasse konnte nicht angelegt werden</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        Exception:
+                        <ul>
+                            <li>array('rc'=>false, 'rv'=>string)<br>Beschreibung, wo der Fehler aufgetreten ist</li>
+                        </ul>
+                    </li>
+                <ul>
+            </details>
+        </td>
+    </tr>
+    <tr>
+        <td>Gebe die Namen aller Klassen wieder</td>
+        <td>
+            <details>
+                <summary>getAllClasses</summary>
+                <ul>
+                    <li>
+                        Return:
+                        <ul>
+                            <li>array('rc'=>true, 'rv'=>array(0,1,n))<br></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Exception:
+                        <ul>
+                            <li>array('rc'=>false, 'rv'=>string)<br>Beschreibung, wo der Fehler aufgetreten ist</li>
+                        </ul>
+                    </li>
+                <ul>
+            </details>
+        </td>
+    </tr>
+    <tr>
+        <td>Gebe die Namen aller gelöschten Klassen wieder</td>
+        <td>
+            <details>
+                <summary>getAllDeletedClasses</summary>
+                <ul>
+                    <li>
+                        Return:
+                        <ul>
+                            <li>array('rc'=>true, 'rv'=>array(0,1,n))<br></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Exception:
+                        <ul>
+                            <li>array('rc'=>false, 'rv'=>string)<br>Beschreibung, wo der Fehler aufgetreten ist</li>
+                        </ul>
+                    </li>
+                <ul>
+            </details>
+        </td>
+    </tr>
+    <tr>
+        <td>Gebe die Namen aller nicht gelöschten Klassen wieder</td>
+        <td>
+            <details>
+                <summary>getAllNotDeletedClasses()</summary>
+                <ul>
+                    <li>
+                        Return:
+                        <ul>
+                            <li>array('rc'=>true, 'rv'=>array(0,1,n))<br></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Exception:
+                        <ul>
+                            <li>array('rc'=>false, 'rv'=>string)<br>Beschreibung, wo der Fehler aufgetreten ist</li>
+                        </ul>
+                    </li>
+                <ul>
+            </details>
+        </td>
+    </tr>
+    <tr>
+        <td>Wechsel des SoftDelete Flags der Klasse</td>
+        <td>
+            <details>
+                <summary>switchSoftDeleteClasses()</summary>
+                <ul>
+                    <li>
+                        Parameter:
+                        <ul>
+                            <li>className = <i>Name der Klasse</i></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Return:
+                        <ul>
+                            <li>array('rc'=>true, 'rv'=>true)<br></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Exception:
+                        <ul>
+                            <li>array('rc'=>false, 'rv'=>string)<br>Beschreibung, wo der Fehler aufgetreten ist</li>
+                        </ul>
+                    </li>
+                <ul>
+            </details>
+        </td>
+    </tr>
+    <tr>
+        <td>Eine Klasse umbennenen</td>
+        <td>
+            <details>
+                <summary>renameClass()</summary>
+                <ul>
+                    <li>
+                        Parameter:
+                        <ul>
+                            <li>oldClassName = <i></i></li>
+                            <li>newClassName = <i></i></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Return:
+                        <ul>
+                            <li>array('rc'=>true, 'rv'=>)<br></li>
+                        </ul>
+                    </li>
+                    <li>
+                        Exception:
+                        <ul>
+                            <li>array('rc'=>false, 'rv'=>string)<br>Beschreibung, wo der Fehler aufgetreten ist</li>
+                        </ul>
+                    </li>
+                <ul>
+            </details>
+        </td>
+    </tr>
+
+
