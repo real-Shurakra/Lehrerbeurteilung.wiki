@@ -3,7 +3,6 @@
         <th>Beschreibung</th>
         <th>Funktion</th>
     </tr>
-
     <tr>
         <td>Ein neues Fach anlegen</td>
         <td>
